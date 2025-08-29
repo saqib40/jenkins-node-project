@@ -1,4 +1,7 @@
-## Some important configurations :
+## The Architecture :
+<img src="image.png">
+
+## Some important configurations for Jenkins:
 
 - Jenkins doesn't know docker, so install Docker Pipeline plugin from the UI.
 - Docker CLI doesn't exist in Jenkins container, so we gotta make it available from our host machine (mine being WSL).
